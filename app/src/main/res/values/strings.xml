@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sabi</string>
+    <string name="reminder_channel">Note reminders</string>
+    <string name="shortcut_talk">Talk</string>
+    <string name="shortcut_talk_long">Talk and make a list</string>
+</resources>
